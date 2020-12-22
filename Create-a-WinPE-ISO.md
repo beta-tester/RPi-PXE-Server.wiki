@@ -3,7 +3,7 @@
 [watch video Create_WinPE.mp4](https://github.com/beta-tester/test/blob/master/Create_WinPE.mp4?raw=true)
 
 ## on a Windows 10 computer:
-1. download Windows ADK and WinPE add-on<br>![](https://github.com/beta-tester/test/blob/master/01%20-%20download%20ADK%20and%20WinPE%20add-on.png)
+1. download Windows ADK and WinPE add-on from [Microsoft "Download and install the Windows ADK" page](https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install)<br>![](https://github.com/beta-tester/test/blob/master/01%20-%20download%20ADK%20and%20WinPE%20add-on.png)
 2. run `adksetup.exe`, the only feature you need is the **"[x] Deployment Tools"**, it needs about 50MByte.<br>![](https://github.com/beta-tester/test/blob/master/02%20-%20run%20adksetup.png)
 3. run `adkwinpesetup.exe`, it needs about 6GByte.<br>![](https://github.com/beta-tester/test/blob/master/03%20-%20run%20adkwinpesetup.png)
 4. run **"Deployment and Imaging Tools Environment"** as administrator.<br>![](https://github.com/beta-tester/test/blob/master/04%20-%20run%20adk%20console.png)
