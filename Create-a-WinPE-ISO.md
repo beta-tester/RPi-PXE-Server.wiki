@@ -1,6 +1,6 @@
 # Create a WinPE ISO
 
-[watch video Create_WinPE.mp4](https://github.com/beta-tester/test/blob/master/Create_WinPE.mp4)
+[watch video Create_WinPE.mp4](https://github.com/beta-tester/test/blob/master/Create_WinPE.mp4?raw=true)
 
 ## on a Windows 10 computer:
 1. download Windows ADK and WinPE add-on<br>![](https://github.com/beta-tester/test/blob/master/01%20-%20download%20ADK%20and%20WinPE%20add-on.png)
