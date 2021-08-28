@@ -17,4 +17,4 @@
 12. copy `win-pe-x86.iso` file to `\\pxe-server\srv\iso`.<br>![](https://github.com/beta-tester/test/blob/master/10%20-%20copy%20win-pe-x86.png)
 
 ## on the pxe-server:
-re-run `bash ~/RPi-PXE-Server/install-pxe-server_pass2.sh`, to generate pxe-menu entries for `win-pe-x86` and `win-pe-x64`.
+re-run `bash ~/RPi-PXE-Server/run.sh`, to generate pxe-menu entries for `win-pe-x86` and `win-pe-x64`.
